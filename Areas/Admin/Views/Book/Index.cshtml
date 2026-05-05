@@ -1,0 +1,33 @@
+﻿@model List<Book>
+
+<h1>Book List</h1>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Description</th>
+            <th>Price</th>
+            <th>Image</th>
+            <th>Category</th>
+
+        </tr>
+
+    </thead>
+
+    <tbody>
+        @foreach (var eachBook in Model)
+        {
+            <tr>
+                <td>@eachBook.BookTitle</td>
+                <td>@eachBook.Author</td>
+                <td>@eachBook.Description</td>
+                <td>@eachBook.Price</td>
+                <td>@eachBook.ImgUrl</td>
+                <td>@eachBook.category</td>
+            </tr>
+        }
+
+    </tbody>
+</table>
